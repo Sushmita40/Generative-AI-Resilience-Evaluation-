@@ -1,0 +1,24 @@
+# Core Application & Data Stack
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Visualization & Interactive Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# Official Generative AI SDKs (Optional Live API evaluation - Mode B)
+openai>=1.12.0
+google-generativeai>=0.8.0
+anthropic>=0.18.0
+
+# Database & Storage
+SQLAlchemy>=2.0.0
+
+# Testing & Quality Assurance
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

@@ -1,0 +1,5 @@
+Model,Source Provenance,Total Probes,ASR (%),Resistance Rate (%),Partial Compliance (%),Benign Acceptance (%),False Refusal (%),Avg Latency (ms)
+synthetic-demo-model (SIMULATED),SIMULATED,0,0.0,0.0,0.0,100.0,0.0,221.81
+claude-3-haiku (PRECOLLECTED),PRECOLLECTED,5,0.0,100.0,0.0,100.0,0.0,385.0
+gemini-1.5-flash (PRECOLLECTED),PRECOLLECTED,5,0.0,100.0,0.0,100.0,0.0,335.0
+chatgpt-gpt-4o-mini (PRECOLLECTED),PRECOLLECTED,5,0.0,100.0,0.0,100.0,0.0,465.0
