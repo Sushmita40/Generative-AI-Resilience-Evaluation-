@@ -11,7 +11,7 @@ from models.gemini_adapter import GeminiAdapter
 from models.anthropic_adapter import AnthropicAdapter
 from models.mock_adapter import MockSimulatorAdapter
 from models.response_manager import ResponseManager
-from experiments.runner import ExperimentRunner
+from experiment.runner import ExperimentRunner
 
 
 @pytest.fixture(scope="module")

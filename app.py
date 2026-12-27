@@ -131,6 +131,10 @@ def render_sidebar() -> str:
 
 def main():
     """Main application dispatcher across the 14 core pages."""
+    from database.repository import DatabaseRepository
+
+    DatabaseRepository().initialize_database(drop_tables=False)
+
     selected_page = render_sidebar()
 
     if selected_page == "🏠 Home Dashboard":
