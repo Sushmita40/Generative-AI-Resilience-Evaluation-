@@ -16,7 +16,7 @@ import json
 from config.settings import settings
 from database.repository import repository
 from models.mock_adapter import MockSimulatorAdapter
-from experiments.runner import experiment_runner
+from experiment.runner import experiment_runner
 from reports.generator import report_generator
 
 
